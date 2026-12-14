@@ -1,0 +1,11 @@
+# flat assembler toolchain fetched by build.bat
+/.toolchain/
+
+# build output (attached to GitHub Releases instead of being tracked)
+/minibin.exe
+
+# python / editor junk
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
